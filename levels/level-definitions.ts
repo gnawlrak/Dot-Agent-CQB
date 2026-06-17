@@ -129,7 +129,8 @@ const BASTION_7: LevelDefinition = {
 
     // --- Sector C: Western Vault & Server Room ---
     { x: 0.05, y: 0.45, width: 0.25, height: 0.015 }, // Main horizontal separator
-    { x: 0.20, y: 0.05, width: 0.015, height: 0.32 }, // Server room partition vertical 
+    { x: 0.20, y: 0.05, width: 0.015, height: 0.10 }, // Server room partition vertical (Top)
+    { x: 0.20, y: 0.23, width: 0.015, height: 0.14 }, // Server room partition vertical (Bottom)
     { x: 0.05, y: 0.22, width: 0.15, height: 0.015 }, // Server room container A
     { x: 0.10, y: 0.33, width: 0.10, height: 0.02 }, // Server room rack B
 
@@ -173,6 +174,9 @@ const BASTION_7: LevelDefinition = {
     // Side Access Security Doors
     { id: 210, hinge: { x: 0.3875, y: 0.55 }, length: 0.07, closedAngle: Math.PI / 2, maxOpenAngle: Math.PI * 0.95, swingDirection: 1 }, 
     { id: 211, hinge: { x: 0.6125, y: 0.55 }, length: 0.07, closedAngle: Math.PI / 2, maxOpenAngle: Math.PI * 0.95, swingDirection: 1 }, 
+
+    // Server room added door
+    { id: 212, hinge: { x: 0.20, y: 0.15 }, length: 0.08, closedAngle: Math.PI / 2, maxOpenAngle: Math.PI * 0.95, swingDirection: -1 },
   ],
   enemies: [
     // Southern Checkpoint Patrols
